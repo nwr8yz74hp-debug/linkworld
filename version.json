@@ -3,5 +3,35 @@
   "versionName": "2.14",
   "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.14/linkworld-arm64-v8a.apk",
   "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.14/linkworld-armeabi-v7a.apk",
-  "notes": "修复深色模式显示不全、检测更新镜像缓存滞后；搜索框/筛选/弹窗深色适配。"
+  "notes": "修复深色模式显示不全、检测更新镜像缓存滞后；搜索框/筛选/弹窗深色适配。",
+  "history": [
+    {
+      "versionName": "2.14",
+      "notes": "深色模式修复、更新镜像三源检测"
+    },
+    {
+      "versionName": "2.10",
+      "notes": "App 内检测更新接通 GitHub"
+    },
+    {
+      "versionName": "2.8",
+      "notes": "多订阅管理"
+    },
+    {
+      "versionName": "2.6",
+      "notes": "控制中心、ColorOS 17 适配"
+    },
+    {
+      "versionName": "2.2",
+      "notes": "规则分流、按应用代理、扫码导入"
+    },
+    {
+      "versionName": "2.1",
+      "notes": "自动检测节点、可用排前面"
+    },
+    {
+      "versionName": "2.0",
+      "notes": "页面重新设计"
+    }
+  ]
 }
