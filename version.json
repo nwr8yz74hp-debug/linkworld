@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.11",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.11/linkworld-arm64-v8a.apk",
-  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.11/linkworld-armeabi-v7a.apk",
-  "notes": "修复深色模式下文字显示不全：副标题、节点名、状态说明等灰色文字恢复显示，不用再切换模式。"
+  "versionCode": 17,
+  "versionName": "2.12",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.12/linkworld-arm64-v8a.apk",
+  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.12/linkworld-armeabi-v7a.apk",
+  "notes": "修复检测更新失败（改走国内镜像）+ 深色模式文字显示不全。"
 }
