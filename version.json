@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.12",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.12/linkworld-arm64-v8a.apk",
-  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.12/linkworld-armeabi-v7a.apk",
-  "notes": "修复检测更新失败（改走国内镜像）+ 深色模式文字显示不全。"
+  "versionCode": 18,
+  "versionName": "2.13",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.13/linkworld-arm64-v8a.apk",
+  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.13/linkworld-armeabi-v7a.apk",
+  "notes": "自查修复：深色模式下搜索框、筛选标签、弹窗、Logo 显示问题；切换订阅后选中节点不再错位；更新包安装前自动校验。"
 }
