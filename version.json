@@ -1,10 +1,14 @@
 {
-  "versionCode": 19,
-  "versionName": "2.14",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.14/linkworld-arm64-v8a.apk",
-  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.14/linkworld-armeabi-v7a.apk",
-  "notes": "修复深色模式显示不全、检测更新镜像缓存滞后；搜索框/筛选/弹窗深色适配。",
+  "versionCode": 20,
+  "versionName": "2.15",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.15/linkworld-arm64-v8a.apk",
+  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.15/linkworld-armeabi-v7a.apk",
+  "notes": "稳定版：节点检测不再误判（真可用/端口通/不可用三档，失败自动复测）；DNS备用、探活多主机、失效切换更稳。",
   "history": [
+    {
+      "versionName": "2.15",
+      "notes": "检测口径修复三档显示、DNS备用、探活与失效切换稳定化"
+    },
     {
       "versionName": "2.14",
       "notes": "深色模式修复、更新镜像三源检测"
