@@ -1,10 +1,14 @@
 {
-  "versionCode": 20,
-  "versionName": "2.15",
-  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.15/linkworld-arm64-v8a.apk",
-  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.15/linkworld-armeabi-v7a.apk",
-  "notes": "稳定版：节点检测不再误判（真可用/端口通/不可用三档，失败自动复测）；DNS备用、探活多主机、失效切换更稳。",
+  "versionCode": 21,
+  "versionName": "2.16",
+  "apkUrl": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.16/linkworld-arm64-v8a.apk",
+  "apkUrlArmv7": "https://github.com/nwr8yz74hp-debug/linkworld/releases/download/v2.16/linkworld-armeabi-v7a.apk",
+  "notes": "界面焕新（仪表盘圆环、延迟曲线、底部导航）+ 30项效率功能：一键最优、合并订阅、定时/Wi-Fi自动开关、诊断与泄漏检测、隐私锁、悬浮窗等。",
   "history": [
+    {
+      "versionName": "2.16",
+      "notes": "界面焕新+30项效率体验功能"
+    },
     {
       "versionName": "2.15",
       "notes": "检测口径修复三档显示、DNS备用、探活与失效切换稳定化"
